@@ -1,2 +1,5 @@
-# github-profile-showcase
-A collection of notes, examples, and experiments for improving open source collaboration workflows.
+## Project Structure
+
+- [README.md](README.md)
+- [CONTRIBUTING](CONTRIBUTING)
+- [LICENSE](LICENSE)
